@@ -1,4 +1,4 @@
-#### c-potts dots
+## c-potts dots
 Uploading mainly as boiler plate dotfiles for myself for when I decide to wipe my arch install again and start over.
 
 #### Install packages
